@@ -1,0 +1,6 @@
+{
+  "name": "Intelligent Route Planner",
+  "description": "An intelligent route optimizer that maps and analyzes shortest paths across Indian cities using advanced graph algorithms like Dijkstra, A* Search, BFS, and Bellman-Ford, enhanced with Gemini AI location interpretation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
